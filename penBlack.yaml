@@ -1,0 +1,14 @@
+# NAME: penBlack
+# AUTHOR: pen
+# REPO: https://pen.010code.cn:8081/pen/clash/penRules
+# UPDATED: 2022-11-24 20:01:02
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+payload:
+  - DOMAIN-SUFFIX,split.io
+  - DOMAIN-SUFFIX,penpen.pen
+  - DOMAIN-KEYWORD,javdb
+  - DOMAIN-KEYWORD,unlock-music
+  - DOMAIN-KEYWORD,penlog
+  - DOMAIN-SUFFIX,penlog.top
