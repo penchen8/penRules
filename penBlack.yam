@@ -1,0 +1,7 @@
+name: penBlack
+color: black
+width: 0.7
+rules:
+  - stroke: solid
+  - ink: permanent
+  - usage: general
