@@ -1,0 +1,20 @@
+# NAME: penWhite
+# AUTHOR: pen
+# REPO: https://pen.010code.cn:8081/pen/clash/penRules
+# UPDATED: 2022-11-24 19:57:52
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+payload:
+  - DOMAIN,ckbu.penlog.top
+  - DOMAIN,ck.penlog.top
+  - DOMAIN-SUFFIX,88dmw.com
+  - DOMAIN-SUFFIX,istatmenus.app
+  - DOMAIN-KEYWORD,010code
+  - DOMAIN-KEYWORD,010codes
+  - DOMAIN-KEYWORD,penc
+  - DOMAIN-KEYWORD,playfabapi
+  - DOMAIN-KEYWORD,jp0663
+  - DOMAIN-KEYWORD,aliyun
+  - DOMAIN-KEYWORD,aliyuncs
+  - DOMAIN-KEYWORD,taobao
